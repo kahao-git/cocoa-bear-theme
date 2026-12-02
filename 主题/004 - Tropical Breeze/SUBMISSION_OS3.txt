@@ -1,0 +1,22 @@
+Tropical Breeze — Xiaomi Theme Store submission copy (OS3)
+
+Title
+Tropical Breeze
+
+Description
+A dew drop on a lotus leaf, the sea blurred behind it. Tropical Breeze is a calm, photographic HyperOS 3 theme: a parallax lock screen that answers gravity and time of day, a second quiet lock page one swipe to the left, a low-contrast home wallpaper with plenty of room for icons, 86 app icons drawn on one ocean-to-sand gradient plate, and message, dial pad and control-centre surfaces in cream, jade and coral. Made for slow mornings.
+
+Tags
+nature, macro, tropical, minimal, emerald, ocean, sunrise
+
+Package
+Tropical Breeze.mtz — 9,174,160 bytes — 618 files — 1080 x 2400 — uiVersion 17
+
+Designer / Author
+jvyiyv
+
+Version
+1.0
+
+Notes
+OS3 build only. Dialog and popup colours are left to the system.
