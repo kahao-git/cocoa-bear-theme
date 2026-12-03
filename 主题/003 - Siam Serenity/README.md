@@ -12,7 +12,7 @@ A cinematic Southeast Asian coastline: sunset coral sky over a golden temple, ju
 
 | Version | Status | Package |
 | --- | --- | --- |
-| HyperOS 3 (Global) | Current build · tested structure | `Siam Serenity.mtz` — 9.60 MB |
+| HyperOS 3 (Global) | Current build · tested structure | `Siam Serenity.mtz` — 9.49 MB |
 | HyperOS 2 / MIUI 14 | Not targeted | MAML 2 + `uiVersion 17` modules |
 
 Local package: `Siam Serenity.mtz` in this folder. Import through Theme Store → Profile → Import local theme, or open the project folder with Xiaomi Theme Editor (Global 2.0.8).
@@ -21,7 +21,7 @@ Local package: `Siam Serenity.mtz` in this folder. Import through Theme Store �
 
 | Item | File | Notes |
 | --- | --- | --- |
-| Design package | `Siam Serenity.mtz` | 9.60 MB, plain zip structure (`description.xml` + modules + `preview/`), unsigned |
+| Design package | `Siam Serenity.mtz` | 9.49 MB, plain zip structure (`description.xml` + modules + `preview/`), unsigned |
 | Layered PSD | `Siam Serenity_Layered_PSD.zip` | 4 layered PSDs: lock screen 13 layers, home 9, messages 5, settings 4 |
 | Previews | `01-lockscreen.jpg`, `01b-lockscreen-quiet.jpg`, `02-home.jpg`, `03-messages.jpg`, `04-settings.jpg`, `05-icons.jpg` | 1080 × 2400, JPEG q93 |
 | Cover | `封面.jpg` | 1080 × 1440 |
@@ -73,7 +73,7 @@ preview/                        store preview frames
 
 - 42 nine-patch assets scanned: 40 clean. `timing_button_n.9.png` and `timing_button_p.9.png` inherit a two-segment left marker from the source set — cosmetic, no effect on stretching.
 - Icon set: 91 PNGs, 512 × 512, 256-colour, average 13 KB after quantisation.
-- Package: 619 files, 9.60 MB (store limit 30 MB), previews included.
+- Package: 614 files, 9.49 MB (store limit 30 MB), previews included.
 - Wallpapers: 1080 × 2400 JPEG, 0.5–0.8 MB each.
 
 ## Known limitations
