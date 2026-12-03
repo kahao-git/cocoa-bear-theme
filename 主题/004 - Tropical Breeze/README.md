@@ -22,20 +22,20 @@ A macro study of a single dew drop resting on a lotus leaf, with the sea dissolv
 
 | System | Version | Local package | Copy-ready text |
 | --- | --- | --- | --- |
-| OS3 (HyperOS 3) | 1.0 | `Tropical Breeze.mtz` (9,550,566 bytes) | [SUBMISSION_OS3.txt](SUBMISSION_OS3.txt) |
+| OS3 (HyperOS 3) | 1.0 | `Tropical Breeze.mtz` (9,436,162 bytes) | [SUBMISSION_OS3.txt](SUBMISSION_OS3.txt) |
 | OS2 | — | not provided, layout is built on the OS3 MAML schema | — |
 
 ## Files in this folder
 
-- Design cover: `00-cover.jpg` (308,488 bytes)
-- Lock screen: `01-lockscreen.jpg` (375,105 bytes)
+- Design cover: `00-cover.jpg` (307,390 bytes)
+- Lock screen: `01-lockscreen.jpg` (367,442 bytes)
 - Lock screen, quiet page: `01b-quiet-view.jpg` (277,987 bytes)
 - Home screen: `02-home.jpg` (334,747 bytes)
 - Messages: `03-messages.jpg` (127,571 bytes)
 - Settings: `04-settings.jpg` (149,370 bytes)
 - Icons: `05-icons.jpg` (334,460 bytes)
 - Control centre: `06-control-center.jpg` (193,929 bytes)
-- Theme package: `Tropical Breeze.mtz` (9,550,566 bytes)
+- Theme package: `Tropical Breeze.mtz` (9,436,162 bytes)
 - Layered sources: `Layered_PSD.zip` (15,344,081 bytes)
 
 ### Inside Layered_PSD.zip
@@ -48,7 +48,7 @@ A macro study of a single dew drop resting on a lotus leaf, with the sea dissolv
 
 ## Verification & notes
 
-- Package: 637 files, 9.11 MB, zip integrity verified, every .9.png passes the Theme Editor 9-patch check (transparent 1 px frame with valid top / left markers), `description.xml` present at the root, modules: lockscreen, wallpaper, icons, four clock widgets, com.android.systemui, com.android.mms, com.android.settings, com.android.contacts, com.miui.home, framework-res, framework-miui-res, miui.systemui.plugin.
+- Package: 635 files, 9.00 MB, zip integrity verified, every .9.png passes the Theme Editor 9-patch check (transparent 1 px frame with valid top / left markers), `description.xml` present at the root, modules: lockscreen, wallpaper, icons, four clock widgets, com.android.systemui, com.android.mms, com.android.settings, com.android.contacts, com.miui.home, framework-res, framework-miui-res, miui.systemui.plugin.
 - Lock screen taps: every hit area is routed through a single `tapZone` variable, so one tap produces exactly one action — torch, camera, weather, calendar or clock. The earlier "torch and camera open together" failure came from parallel `&&` chains on raw touch coordinates; the zones are now mutually exclusive by construction.
 - Lock screen content: parallax driven by the gravity sensor, dew ripple and bokeh animated over time, weather and calendar cards read live data, swipe up to unlock with a fade-and-lift transition, swipe left for the second page.
 - Icons: 86 packages rendered (53 required apps covered: 31 system, 10 overseas, 12 Google), one 38° ocean-to-sand gradient plate, white glyphs cropped to equal optical weight, 15% palm watermark. Settings module: 73 `ic_*` redrawn in the same language, no duplicated glyphs, focused state marked with a coral badge.
