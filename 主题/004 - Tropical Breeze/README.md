@@ -22,7 +22,7 @@ A macro study of a single dew drop resting on a lotus leaf, with the sea dissolv
 
 | System | Version | Local package | Copy-ready text |
 | --- | --- | --- | --- |
-| OS3 (HyperOS 3) | 1.0 | `Tropical Breeze.mtz` (9,619,610 bytes) | [SUBMISSION_OS3.txt](SUBMISSION_OS3.txt) |
+| OS3 (HyperOS 3) | 1.0 | `Tropical Breeze.mtz` (9,619,654 bytes) | [SUBMISSION_OS3.txt](SUBMISSION_OS3.txt) |
 | OS2 | — | not provided, layout is built on the OS3 MAML schema | — |
 
 ## Files in this folder
@@ -35,7 +35,7 @@ A macro study of a single dew drop resting on a lotus leaf, with the sea dissolv
 - Settings: `04-settings.jpg` (149,370 bytes)
 - Icons: `05-icons.jpg` (334,460 bytes)
 - Control centre: `06-control-center.jpg` (193,929 bytes)
-- Theme package: `Tropical Breeze.mtz` (9,619,610 bytes)
+- Theme package: `Tropical Breeze.mtz` (9,619,654 bytes)
 - Layered sources: `Layered_PSD.zip` (15,344,081 bytes)
 
 ### Inside Layered_PSD.zip
