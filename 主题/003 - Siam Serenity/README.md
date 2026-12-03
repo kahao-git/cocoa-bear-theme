@@ -12,7 +12,7 @@ A cinematic Southeast Asian coastline: sunset coral sky over a golden temple, ju
 
 | Version | Status | Package |
 | --- | --- | --- |
-| HyperOS 3 (Global) | Current build · tested structure | `Siam Serenity.mtz` — 9.54 MB |
+| HyperOS 3 (Global) | Current build · tested structure | `Siam Serenity.mtz` — 9.56 MB |
 | HyperOS 2 / MIUI 14 | Not targeted | MAML 2 + `uiVersion 17` modules |
 
 Local package: `Siam Serenity.mtz` in this folder. Import through Theme Store → Profile → Import local theme, or open the project folder with Xiaomi Theme Editor (Global 2.0.8).
@@ -21,7 +21,7 @@ Local package: `Siam Serenity.mtz` in this folder. Import through Theme Store �
 
 | Item | File | Notes |
 | --- | --- | --- |
-| Design package | `Siam Serenity.mtz` | 9.54 MB, plain zip structure (`description.xml` + modules + `preview/`), unsigned |
+| Design package | `Siam Serenity.mtz` | 9.56 MB, plain zip structure (`description.xml` + modules + `preview/`), unsigned |
 | Layered PSD | `Siam Serenity_Layered_PSD.zip` | 4 layered PSDs: lock screen 13 layers, home 9, messages 5, settings 4 |
 | Previews | `01-lockscreen.jpg`, `01b-lockscreen-quiet.jpg`, `02-home.jpg`, `03-messages.jpg`, `04-settings.jpg`, `05-icons.jpg` | 1080 × 2400, JPEG q93 |
 | Cover | `封面.jpg` | 1080 × 1440 |
@@ -34,10 +34,11 @@ Local package: `Siam Serenity.mtz` in this folder. Import through Theme Store �
 | 1 | Dynamic lock screen | MAML scene: drifting sea mist, breathing sun glow, water shimmer, parallax coconut fronds driven by the gravity sensor, floating light motes, warm/cool veil that swaps with `#hour24` |
 | 2 | Second lock screen | Swipe horizontally to a quiet page — day number, month, weekday and the theme wordmark over the minimal temple-silhouette wallpaper; swipe right to return |
 | 3 | Home wallpaper | Rainforest haze with a coral afterglow in the upper right, darkened top and bottom bands, wide negative space for a 4×5 grid and readable labels |
+| 4 | Launcher labels | `icon_title_text_light` / `_dark` raised to cream `#F5FFF8EC`; the old teal `#0B3334` had almost no contrast on the dark rainforest wallpaper |
 | 4 | Lock screen typography | DIN Next LT Pro Light for the clock, HarmonyOS Sans for date and cards, cream `#FFF6EA` / sand `#F3DFC4` / accent `#C9A98A` |
 | 5 | Shortcuts | Torch (broadcast `miui.intent.action.TOGGLE_TORCH` + state refresh from `Settings.Global`), camera (lock-screen-safe intent), swipe-up unlock, tap zones with a 46 px travel guard |
 | 6 | Weather / time / date | Live `ContentProviderBinder` on `content://weather/actualWeatherData/1` (temperature, icon code); clock and calendar use MAML `DateTime` / `Text` with English formats |
-| 7 | Lock screen widgets | Two 420 × 150 px capsules, single row: icon + value share the same optical centre, both values 56 px `mipro-demibold` cream; tappable — weather opens `com.miui.weather2`, calendar opens `com.xiaomi.calendar` |
+| 7 | Lock screen widgets | Two content-hugging capsules (204 / 246 × 112 px, ~30% ink tint): weather = icon + temperature, calendar = icon + day + month + weekday; icon and value share one optical axis, day/temperature the same 52 px `mipro-demibold`; tappable — weather opens `com.miui.weather2`, calendar opens `com.xiaomi.calendar` |
 | 8 | Unlock animation | Drag displacement on the whole scene, layered fade, fronds and mist lift faster than the type, hint text fades out with the swipe |
 | 9 | Icons | 53 store-spec icons (31 system + 10 overseas + 12 Google), 91 package names covered, 512 × 512, 256-colour quantised; flat vector glyphs on a shared sunset-to-turquoise gradient plate with a cream inner stroke |
 | 10 | System UI | Contacts, dialer, messages, settings, notification shade, quick settings, launcher and framework colour maps rebuilt around the Siam palette; native dialog and window backgrounds left untouched |
@@ -73,7 +74,7 @@ preview/                        store preview frames
 
 - 42 nine-patch assets scanned: 40 clean. `timing_button_n.9.png` and `timing_button_p.9.png` inherit a two-segment left marker from the source set — cosmetic, no effect on stretching.
 - Icon set: 91 PNGs, 512 × 512, 256-colour, average 13 KB after quantisation.
-- Package: 615 files, 9.54 MB (store limit 30 MB), previews included.
+- Package: 616 files, 9.56 MB (store limit 30 MB), previews included.
 - Wallpapers: 1080 × 2400 JPEG, 0.5–0.8 MB each.
 
 ## Known limitations
