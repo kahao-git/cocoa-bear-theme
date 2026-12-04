@@ -1,0 +1,21 @@
+Christmas Bear — HyperOS 2 (Global) submission text
+Designer: jvyiyv · Author: jvyiyv · Version 1.0
+
+TITLE
+Christmas Bear
+
+FULL DESCRIPTION
+A felt bear, a red knitted hat and a mug of cocoa by a frosted window. Christmas Bear
+brings the same hand-stitched Christmas workshop to HyperOS 2: an animated lock screen
+with gravity parallax, drifting snow and a live weather and calendar chip, a second quiet
+lock page one swipe to the left, a cream home wallpaper with room for icons, 86 felt app
+icons, and message, dial pad, settings and control-centre surfaces in cream, berry red
+and pine.
+
+TECHNICAL
+uiVersion 16 · miuiAdapterVersion 2.1 · editorVersion 2.0.8 · moduleVersion 0.0.2
+Canvas 1080 x 2400 · 597 entries · 11.1 MB · OS3-only drawables removed
+Same design source as the OS3 build; lock-screen MAML unchanged.
+
+TAGS
+christmas, felt, handmade, bear, cosy, cream, red, winter, minimal

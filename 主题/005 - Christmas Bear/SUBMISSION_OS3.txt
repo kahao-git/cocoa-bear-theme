@@ -1,0 +1,39 @@
+Christmas Bear — HyperOS 3 (Global) submission text
+Designer: jvyiyv · Author: jvyiyv · Version 1.0
+
+TITLE
+Christmas Bear
+
+SHORT DESCRIPTION (<= 80 chars)
+A felt bear in a Santa hat, cocoa in hand, and snow that moves with your phone.
+
+FULL DESCRIPTION
+A felt bear, a red knitted hat and a mug of cocoa by a frosted window. Christmas Bear
+is a warm HyperOS theme: a parallax lock screen where snow drifts with gravity and the
+room light warms as the evening goes on, a second quiet lock page one swipe to the left,
+a cream home wallpaper with room to breathe, 86 app icons stitched on felt plates, and
+message, dial pad, settings and control-centre surfaces in cream, berry red and pine.
+Christmas, slowly.
+
+WHAT IS THEMED
+- Lock screen: animated snow (9 sprites, independent speed / drift / depth), gravity
+  parallax, hour-driven warm light, swipe-up unlock with a lift-and-fade transition,
+  swipe-left second page, live weather chip, live calendar chip, torch and camera.
+- Wallpapers: lock photo, low-contrast home frame, quiet-page frame (1080 x 2400).
+- Icons: 86 package names / 68 designs, covering 53 store-spec apps (31 system,
+  10 overseas, 12 Google); felt plate + running stitch + embroidered glyph.
+- System: status bar, notification shade, quick settings, brightness and volume,
+  message bubbles (sent / received), composer, dial pad, call screen, contacts,
+  settings (161 function glyphs, no duplicates), four clock widgets.
+
+PALETTE
+Cream #FFFBF2, cream plate #F7EAD5, berry red #B0443C, pine #3A6350,
+cocoa #3E2A1D, caramel #C5854A, gold #E0AD64.
+
+TECHNICAL
+uiVersion 17 · miuiAdapterVersion 3.3 · editorVersion 2.0.8 · moduleVersion 0.0.2
+Canvas 1080 x 2400 · 602 entries · 11.1 MB · description.xml at package root
+Dialogs, popups, menus and toasts intentionally left to the system palette.
+
+TAGS
+christmas, felt, handmade, bear, cosy, cream, red, winter, minimal
