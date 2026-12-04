@@ -22,8 +22,8 @@ A cocoa-brown felt bear in a knitted Santa hat, holding a mug of hot cocoa in fr
 
 | System | Version | Local package | Copy-ready text |
 | --- | --- | --- | --- |
-| OS3 (HyperOS 3) | 1.0 | `Christmas Bear (OS3).mtz` (11,085,145 bytes) | [SUBMISSION_OS3.txt](SUBMISSION_OS3.txt) |
-| OS2 (HyperOS 2) | 1.0 | `Christmas Bear (OS2).mtz` (11,069,578 bytes) | [SUBMISSION_OS2.txt](SUBMISSION_OS2.txt) |
+| OS3 (HyperOS 3) | 1.0 | `Christmas Bear (OS3).mtz` (11,107,846 bytes) | [SUBMISSION_OS3.txt](SUBMISSION_OS3.txt) |
+| OS2 (HyperOS 2) | 1.0 | `Christmas Bear (OS2).mtz` (11,092,279 bytes) | [SUBMISSION_OS2.txt](SUBMISSION_OS2.txt) |
 
 The two packages share one design source. The OS2 build drops the OS3-only drawables (`*_os3.png`), keeps the same lock-screen MAML, and declares the older adapter so the Theme Editor accepts it on HyperOS 2 devices.
 
@@ -37,8 +37,8 @@ The two packages share one design source. The OS2 build drops the OS3-only drawa
 - Settings: `04-settings.jpg` (157,454 bytes)
 - Icons: `05-icons.jpg` (417,388 bytes)
 - Control centre: `06-control-center.jpg` (165,021 bytes)
-- OS3 package: `Christmas Bear (OS3).mtz` (11,085,145 bytes, 602 entries)
-- OS2 package: `Christmas Bear (OS2).mtz` (11,069,578 bytes, 597 entries)
+- OS3 package: `Christmas Bear (OS3).mtz` (11,107,846 bytes, 602 entries)
+- OS2 package: `Christmas Bear (OS2).mtz` (11,092,279 bytes, 597 entries)
 - Layered sources: `Christmas_Bear_Layered_PSD.zip` (12,418,864 bytes)
 
 ### Inside Christmas_Bear_Layered_PSD.zip
